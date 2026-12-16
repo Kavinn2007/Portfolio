@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="30%" cy="60%" r="60%">
+      <stop offset="0%" stop-color="#39E600" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#18E2D8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pulse1" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#39E600" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#39E600"/>
+      <stop offset="100%" stop-color="#18E2D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="#090A0B"/>
+  <rect width="640" height="360" fill="url(#g1)"/>
+  <g stroke="#1C2022" stroke-width="1">
+    <line x1="0" y1="90" x2="640" y2="90"/><line x1="0" y1="180" x2="640" y2="180"/><line x1="0" y1="270" x2="640" y2="270"/>
+    <line x1="160" y1="0" x2="160" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/>
+  </g>
+  <rect x="190" y="76" width="260" height="208" rx="14" stroke="#242A2C" stroke-width="1.5" fill="#0D0F10"/>
+  <path d="M90 198 H222 L248 144 L276 238 L306 164 L328 198 H550" stroke="url(#pulse1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="320" cy="118" r="18" stroke="#39E600" stroke-opacity="0.6" stroke-width="1.5"/>
+  <path d="M320 110 V126 M312 118 H328" stroke="#39E600" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="328" cy="198" r="5" fill="#18E2D8"/>
+  <text x="214" y="258" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#8C939A" letter-spacing="2">ENCRYPTED RECORD VAULT</text>
+</svg>

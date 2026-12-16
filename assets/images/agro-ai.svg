@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <defs>
+    <radialGradient id="g2" cx="65%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#39E600" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#2EE89A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="#090A0B"/>
+  <rect width="640" height="360" fill="url(#g2)"/>
+  <g stroke="#1C2022" stroke-width="1">
+    <circle cx="320" cy="180" r="128" stroke-dasharray="4 6"/>
+    <circle cx="320" cy="180" r="88"/>
+  </g>
+  <path d="M320 96 C378 112, 404 166, 382 222 C356 268, 284 268, 258 222 C236 166, 262 112, 320 96 Z" stroke="#39E600" stroke-width="1.8" fill="#39E600" fill-opacity="0.05"/>
+  <path d="M320 118 V244 M320 156 L354 138 M320 184 L286 164 M320 208 L352 192" stroke="#18E2D8" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M210 108 H234 V132 M430 108 H406 V132 M210 252 H234 V228 M430 252 H406 V228" stroke="#39E600" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="320" y="314" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#8C939A" letter-spacing="2">MOBILENETV3 // LEAF DIAGNOSTICS</text>
+</svg>

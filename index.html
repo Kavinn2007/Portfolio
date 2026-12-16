@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavin P. — ECE Undergraduate | Embedded Systems &amp; IoT | Full-Stack &amp; AI Developer</title>
+  <meta name="description" content="Personal portfolio of Kavin P. — Electronics &amp; Communication Engineering undergraduate, Embedded Systems &amp; IoT enthusiast, Full-Stack Developer, and AI Developer in Tamil Nadu, India.">
+  <meta name="keywords" content="Kavin P, ECE Undergraduate, Embedded Systems, IoT, ESP32, Arduino, Full-Stack Developer, AI Developer, PyTorch, FastAPI, React, Tamil Nadu">
+  <meta name="author" content="Kavin P.">
+  <meta name="theme-color" content="#050505">
+
+  <meta property="og:title" content="Kavin P. — ECE Undergraduate | Embedded Systems &amp; IoT | Full-Stack &amp; AI Developer">
+  <meta property="og:description" content="Electronics &amp; Communication Engineering undergraduate building intelligent hardware-software systems across Embedded Systems, IoT, Full-Stack Development, and AI.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Top Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Subtle Desktop Custom Cursor Follower -->
+  <div class="cursor-aura" id="cursor-aura" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a class="nav-brand" href="#home" aria-label="Kavin P. Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>KAVIN P<span class="accent-text">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="primary-nav-links">
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="nav-socials" aria-label="Social Profiles">
+          <a
+            class="icon-link"
+            href="https://github.com/Kavinn2007"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kavin P. on GitHub"
+            title="GitHub"
+          >
+            <i data-lucide="github" aria-hidden="true"></i>
+            <svg class="icon-fallback" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <a
+            class="icon-link"
+            href="https://www.linkedin.com/in/kavin-padmanaban-4b8578332/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kavin P. on LinkedIn"
+            title="LinkedIn"
+          >
+            <i data-lucide="linkedin" aria-hidden="true"></i>
+            <svg class="icon-fallback" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="#home">Home</a></li>
+        <li><a class="mobile-nav-link" href="#about">About</a></li>
+        <li><a class="mobile-nav-link" href="#education">Education</a></li>
+        <li><a class="mobile-nav-link" href="#skills">Skills</a></li>
+        <li><a class="mobile-nav-link" href="#projects">Projects</a></li>
+        <li><a class="mobile-nav-link" href="#experience">Experience</a></li>
+        <li><a class="mobile-nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <div class="mobile-socials">
+        <a class="mobile-social-link mono" href="https://github.com/Kavinn2007" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="mobile-social-link mono" href="https://www.linkedin.com/in/kavin-padmanaban-4b8578332/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 01 — HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="atmosphere-layer atmosphere-layer--base"></div>
+        <div class="atmosphere-layer atmosphere-layer--green"></div>
+        <div class="atmosphere-layer atmosphere-layer--cyan"></div>
+        <div class="atmosphere-layer atmosphere-layer--horizon"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-center">
+          <p class="hero-kicker mono" data-hero-anim="kicker">HELLO, I'M</p>
+
+          <h1 class="hero-title" id="hero-heading" aria-label="KAVIN P.">KAVIN P.</h1>
+
+          <div class="hero-positioning mono" aria-label="Professional Positioning">
+            <p class="hero-degree-line" data-hero-anim="role">Electronics &amp; Communication Engineering Undergraduate</p>
+            <ul class="hero-roles" aria-label="Roles">
+              <li data-hero-anim="role">Embedded Systems &amp; IoT Enthusiast</li>
+              <li class="role-divider" data-hero-anim="role" aria-hidden="true">|</li>
+              <li data-hero-anim="role">Full-Stack Developer</li>
+              <li class="role-divider" data-hero-anim="role" aria-hidden="true">|</li>
+              <li data-hero-anim="role">AI Developer</li>
+            </ul>
+          </div>
+
+          <p class="hero-description" data-hero-anim="description">
+            Building intelligent hardware-software systems by combining embedded electronics, IoT, full-stack engineering, and artificial intelligence.
+          </p>
+
+          <div class="hero-cta" data-hero-anim="cta">
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore My Work</span>
+              <i data-lucide="arrow-down-right" aria-hidden="true"></i>
+              <svg class="icon-fallback" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="7" x2="17" y2="17"></line>
+                <polyline points="17 7 17 17 7 17"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-pillars mono" data-hero-anim="pillars" aria-label="Core Focus Areas">
+          <span>EMBEDDED SYSTEMS &amp; IOT</span>
+          <span class="pillar-dot" aria-hidden="true"></span>
+          <span>ECE ENGINEERING</span>
+          <span class="pillar-dot" aria-hidden="true"></span>
+          <span>FULL-STACK DEVELOPMENT</span>
+          <span class="pillar-dot" aria-hidden="true"></span>
+          <span>AI &amp; ML</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-rule" aria-hidden="true"><span class="section-rule-line"></span></div>
+
+    <!-- SECTION 02 — ABOUT ME -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="header">
+          <p class="section-index mono">01 // ABOUT ME</p>
+          <h2 class="section-title" id="about-heading">Engineering Across Intelligence, Software &amp; Silicon.</h2>
+        </div>
+
+        <div class="about-editorial">
+          <div class="about-lead-col" data-reveal="up">
+            <p class="about-statement">
+              An Electronics and Communication Engineering undergraduate based in <span class="text-white">Tamil Nadu, India</span>, with a primary focus on <span class="text-white">Embedded Systems &amp; IoT</span>—bridging microcontroller hardware, full-stack software, and applied AI into cohesive intelligent systems.
+            </p>
+
+            <div class="about-meta-row mono">
+              <div class="meta-cell">
+                <span class="meta-label">LOCATION</span>
+                <span class="meta-value">Tamil Nadu, India</span>
+              </div>
+              <div class="meta-cell">
+                <span class="meta-label">DISCIPLINE</span>
+                <span class="meta-value">B.E. Electronics &amp; Communication</span>
+              </div>
+              <div class="meta-cell">
+                <span class="meta-label">PRIMARY FOCUS</span>
+                <span class="meta-value accent-text">Embedded Systems &amp; IoT</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-detail-col">
+            <div class="about-block" data-reveal="up">
+              <h3 class="editorial-label mono">PERSONAL INTRODUCTION &amp; MINDSET</h3>
+              <p class="body-copy">
+                As an ECE undergraduate, I approach engineering from the hardware-software boundary outward: understanding signals, sensors, communication buses, and deterministic firmware on microcontrollers before layering scalable web platforms and machine learning intelligence on top.
+              </p>
+              <p class="body-copy">
+                From offline voice activation on ESP32 edge devices to full-stack health wallets, agricultural plant vision, and financial fraud analytics, I focus on hardware-aware reliability, clean architecture, and practical real-world execution.
+              </p>
+            </div>
+
+            <div class="specializations" data-reveal="stagger-group">
+              <h3 class="editorial-label mono">AREAS OF SPECIALIZATION</h3>
+              <ul class="spec-list">
+                <li class="spec-row spec-row--primary" data-reveal="stagger-item">
+                  <span class="spec-num mono">01</span>
+                  <div class="spec-text">
+                    <div class="spec-heading-row">
+                      <h4>Embedded Systems &amp; IoT</h4>
+                      <span class="spec-primary-label mono">PRIMARY SPECIALIZATION</span>
+                    </div>
+                    <p>Designing and developing intelligent hardware-software systems using ESP32, Arduino, microcontrollers, sensors, embedded programming, IoT communication, firmware development, and real-time device integration.</p>
+                    <p class="spec-tech mono">ESP32 · Arduino · C/C++ · Embedded C · Sensors · IoT · UART · I2C · SPI</p>
+                  </div>
+                </li>
+                <li class="spec-row" data-reveal="stagger-item">
+                  <span class="spec-num mono">02</span>
+                  <div class="spec-text">
+                    <h4>Full-Stack Development</h4>
+                    <p>Building responsive web applications, scalable backend services, REST APIs, database-driven platforms, and modern software solutions.</p>
+                    <p class="spec-tech mono">React · JavaScript · TypeScript · Node.js · FastAPI · Python · PostgreSQL · Supabase</p>
+                  </div>
+                </li>
+                <li class="spec-row" data-reveal="stagger-item">
+                  <span class="spec-num mono">03</span>
+                  <div class="spec-text">
+                    <h4>Artificial Intelligence &amp; Machine Learning</h4>
+                    <p>Developing intelligent applications using machine learning, deep learning, computer vision, model training, and AI-powered automation.</p>
+                    <p class="spec-tech mono">Python · PyTorch · OpenCV · Computer Vision · Deep Learning · ONNX</p>
+                  </div>
+                </li>
+                <li class="spec-row" data-reveal="stagger-item">
+                  <span class="spec-num mono">04</span>
+                  <div class="spec-text">
+                    <h4>Cloud Computing &amp; Software Architecture</h4>
+                    <p>Understanding and implementing cloud-ready applications, API deployment, infrastructure fundamentals, scalable backend systems, and cloud services.</p>
+                    <p class="spec-tech mono">Microsoft Azure · AWS · Cloud Computing · REST APIs · Docker</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-rule" aria-hidden="true"><span class="section-rule-line"></span></div>
+
+    <!-- SECTION 03 — EDUCATION -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="header">
+          <p class="section-index mono">02 // EDUCATION</p>
+          <h2 class="section-title" id="education-heading">Academic Timeline</h2>
+        </div>
+
+        <ol class="edu-timeline" id="edu-timeline" aria-label="Academic Qualifications">
+          <span class="edu-spine" aria-hidden="true"><span class="edu-spine-fill" id="edu-spine-fill"></span></span>
+
+          <li class="edu-entry edu-entry--primary" data-reveal="timeline">
+            <span class="edu-dot edu-dot--active" aria-hidden="true"></span>
+            <div class="edu-content">
+              <div class="edu-top">
+                <span class="edu-tag mono">BACHELOR OF ENGINEERING</span>
+                <span class="edu-date mono">2024 – Present</span>
+              </div>
+              <h3 class="edu-school">V.S.B. Engineering College (Autonomous), Karur</h3>
+              <p class="edu-program">B.E. Electronics and Communication Engineering</p>
+              <div class="edu-metrics mono">
+                <span class="metric-chip metric-chip--accent">CGPA: 8.01 / 10.0</span>
+                <span class="metric-chip">Status: Currently Pursuing</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="edu-entry" data-reveal="timeline">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-content">
+              <div class="edu-top">
+                <span class="edu-tag mono">HIGHER SECONDARY CERTIFICATE (HSC)</span>
+                <span class="edu-date mono">2024</span>
+              </div>
+              <h3 class="edu-school">Holy Cross Matriculation Higher Secondary School</h3>
+              <div class="edu-metrics mono">
+                <span class="metric-chip metric-chip--accent">Score: 82%</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="edu-entry" data-reveal="timeline">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-content">
+              <div class="edu-top">
+                <span class="edu-tag mono">SECONDARY SCHOOL LEAVING CERTIFICATE (SSLC)</span>
+                <span class="edu-date mono">2022</span>
+              </div>
+              <h3 class="edu-school">Holy Cross Matriculation Higher Secondary School</h3>
+              <div class="edu-metrics mono">
+                <span class="metric-chip metric-chip--accent">Score: 90%</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="section-rule" aria-hidden="true"><span class="section-rule-line"></span></div>
+
+    <!-- SECTION 04 — TECHNICAL SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="header">
+          <p class="section-index mono">03 // TECHNICAL SKILLS</p>
+          <h2 class="section-title" id="skills-heading">Engineering Stack &amp; Capabilities</h2>
+          <p class="section-lead">
+            Select or hover over any domain or technology to inspect how each layer fits into end-to-end intelligent systems.
+          </p>
+        </div>
+
+        <div class="skills-interactive" data-reveal="up">
+          <div class="skill-inspector" id="skill-inspector" aria-live="polite">
+            <span class="inspector-kicker mono" id="inspector-kicker">ALL DOMAINS ACTIVE</span>
+            <p class="inspector-text" id="inspector-text">
+              Full-spectrum stack spanning low-level C and ESP32 hardware, PyTorch vision models, FastAPI/Node.js services, React interfaces, and cloud data stores.
+            </p>
+          </div>
+
+          <div class="skill-filter-bar" role="tablist" aria-label="Skill Categories">
+            <button type="button" class="skill-filter-btn is-active mono" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="skill-filter-btn mono" data-skill-filter="programming" role="tab" aria-selected="false">Programming</button>
+            <button type="button" class="skill-filter-btn mono" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            <button type="button" class="skill-filter-btn mono" data-skill-filter="backend" role="tab" aria-selected="false">Backend</button>
+            <button type="button" class="skill-filter-btn mono" data-skill-filter="ai-ml" role="tab" aria-selected="false">AI &amp; ML</button>
+            <button type="button" class="skill-filter-btn mono" data-skill-filter="database" role="tab" aria-selected="false">Database</button>
+            <button type="button" class="skill-filter-btn mono" data-skill-filter="embedded" role="tab" aria-selected="false">Embedded</button>
+            <button type="button" class="skill-filter-btn mono" data-skill-filter="cloud" role="tab" aria-selected="false">Cloud</button>
+          </div>
+
+          <div class="skill-matrix" id="skill-matrix">
+            <div class="skill-row" data-skill-cat="programming" data-cat-desc="Core systems, scripting, and web application languages.">
+              <div class="skill-row-label">
+                <span class="skill-num mono">01</span>
+                <h3 class="skill-cat-title">Programming</h3>
+              </div>
+              <ul class="skill-nodes">
+                <li><button type="button" class="skill-node mono" data-skill="Python" data-note="Primary language for PyTorch training pipelines, FastAPI backends, and data engineering.">Python</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="JavaScript" data-note="Interactive client interfaces, DOM choreography, and Node.js backend workflows.">JavaScript</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="C" data-note="Deterministic microcontroller firmware and low-level memory/register programming.">C</button></li>
+              </ul>
+            </div>
+
+            <div class="skill-row" data-skill-cat="frontend" data-cat-desc="Semantic interfaces, motion design, and responsive web architecture.">
+              <div class="skill-row-label">
+                <span class="skill-num mono">02</span>
+                <h3 class="skill-cat-title">Frontend</h3>
+              </div>
+              <ul class="skill-nodes">
+                <li><button type="button" class="skill-node mono" data-skill="HTML" data-note="Accessible, semantic document structure with clean SEO metadata.">HTML</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="CSS" data-note="Fluid responsive grids, atmospheric lighting, and GPU-friendly transitions.">CSS</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="JavaScript" data-note="Modular interactive controllers, state handling, and animation synchronization.">JavaScript</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="React" data-note="Component-driven web applications and interactive dashboards.">React</button></li>
+              </ul>
+            </div>
+
+            <div class="skill-row" data-skill-cat="backend" data-cat-desc="High-throughput APIs, inference endpoints, and service orchestration.">
+              <div class="skill-row-label">
+                <span class="skill-num mono">03</span>
+                <h3 class="skill-cat-title">Backend</h3>
+              </div>
+              <ul class="skill-nodes">
+                <li><button type="button" class="skill-node mono" data-skill="Python" data-note="Async services, ML inference pipelines, and scientific compute APIs.">Python</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="FastAPI" data-note="Typed, high-performance REST APIs serving ML models and application data.">FastAPI</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="Node.js" data-note="Event-driven JavaScript services and real-time backend integrations.">Node.js</button></li>
+              </ul>
+            </div>
+
+            <div class="skill-row" data-skill-cat="ai-ml" data-cat-desc="Neural architectures, agricultural vision, and predictive analytics.">
+              <div class="skill-row-label">
+                <span class="skill-num mono">04</span>
+                <h3 class="skill-cat-title">AI &amp; Machine Learning</h3>
+              </div>
+              <ul class="skill-nodes">
+                <li><button type="button" class="skill-node mono" data-skill="PyTorch" data-note="Model design, custom loss functions, training, and architecture experimentation.">PyTorch</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="Computer Vision" data-note="Plant pathology classification, visual inspection, and lightweight edge inference.">Computer Vision</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="Deep Learning" data-note="Convolutional neural networks tuned for accuracy and constrained edge latency.">Deep Learning</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="Machine Learning" data-note="Anomaly detection, fraud/AML scoring, and predictive modeling pipelines.">Machine Learning</button></li>
+              </ul>
+            </div>
+
+            <div class="skill-row" data-skill-cat="database" data-cat-desc="Relational storage, edge persistence, and managed auth/data platforms.">
+              <div class="skill-row-label">
+                <span class="skill-num mono">05</span>
+                <h3 class="skill-cat-title">Database</h3>
+              </div>
+              <ul class="skill-nodes">
+                <li><button type="button" class="skill-node mono" data-skill="PostgreSQL" data-note="Structured relational schemas for clinical records and AML audit logs.">PostgreSQL</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="Supabase" data-note="Managed Postgres, authentication, and real-time data synchronization.">Supabase</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="SQLite" data-note="Lightweight embedded storage for local-first and prototype workflows.">SQLite</button></li>
+              </ul>
+            </div>
+
+            <div class="skill-row" data-skill-cat="embedded" data-cat-desc="Edge hardware, microcontroller telemetry, and offline voice systems.">
+              <div class="skill-row-label">
+                <span class="skill-num mono">06</span>
+                <h3 class="skill-cat-title">Embedded Systems</h3>
+              </div>
+              <ul class="skill-nodes">
+                <li><button type="button" class="skill-node mono" data-skill="ESP32" data-note="Wi-Fi/BLE sensor nodes, edge audio triggers, and telemetry streaming.">ESP32</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="Arduino" data-note="Rapid hardware prototyping, sensor interfacing, and embedded control loops.">Arduino</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="IoT" data-note="Connected physical-to-cloud architectures bridging field sensors with analytics.">IoT</button></li>
+              </ul>
+            </div>
+
+            <div class="skill-row" data-skill-cat="cloud" data-cat-desc="Cloud infrastructure for model hosting, APIs, and scalable deployment.">
+              <div class="skill-row-label">
+                <span class="skill-num mono">07</span>
+                <h3 class="skill-cat-title">Cloud</h3>
+              </div>
+              <ul class="skill-nodes">
+                <li><button type="button" class="skill-node mono" data-skill="Microsoft Azure" data-note="Cloud compute, container deployment, and managed AI/application services.">Microsoft Azure</button></li>
+                <li><button type="button" class="skill-node mono" data-skill="AWS" data-note="Scalable storage, compute instances, and backend service deployment.">AWS</button></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-rule" aria-hidden="true"><span class="section-rule-line"></span></div>
+
+    <!-- SECTION 05 — FEATURED PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="header">
+          <p class="section-index mono">04 // FEATURED PROJECTS</p>
+          <h2 class="section-title" id="projects-heading">Selected Systems &amp; Research</h2>
+          <p class="section-lead">
+            Applied builds spanning digital health records, agricultural edge vision, financial AML analytics, and offline embedded voice activation.
+          </p>
+        </div>
+
+        <div class="projects-list">
+          <!-- 01. MEDIMIND -->
+          <article class="project-entry" data-reveal="project">
+            <div class="project-media">
+              <img src="assets/images/medimind.svg" alt="MEDIMIND Health Wallet system schematic" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-header-meta mono">
+                <span class="project-idx">01</span>
+                <span class="project-domain">HEALTH TECH</span>
+              </div>
+              <h3 class="project-name">MEDIMIND — Health Wallet</h3>
+              <p class="project-summary">Digital health record management and emergency assistance platform.</p>
+              <div class="project-insights">
+                <div class="insight-item">
+                  <span class="insight-label mono">PROBLEM SOLVED</span>
+                  <p>Fragmented patient histories slow down triage and emergency medical decision-making.</p>
+                </div>
+                <div class="insight-item">
+                  <span class="insight-label mono">KEY INNOVATION</span>
+                  <p>Unified digital health wallet pairing structured longitudinal records with rapid emergency-ready summaries.</p>
+                </div>
+              </div>
+              <ul class="project-tech mono" aria-label="Technologies used">
+                <li>React</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>Supabase</li>
+              </ul>
+              <div class="project-footer">
+                <button type="button" class="btn-detail" data-project-open="medimind">
+                  <span>View Details</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                  <svg class="icon-fallback" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. AGRO AI -->
+          <article class="project-entry project-entry--reverse" data-reveal="project">
+            <div class="project-media">
+              <img src="assets/images/agro-ai.svg" alt="AGRO AI plant disease detection schematic" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-header-meta mono">
+                <span class="project-idx">02</span>
+                <span class="project-domain">AGRICULTURAL VISION</span>
+              </div>
+              <h3 class="project-name">AGRO AI — Plant Disease Detection</h3>
+              <p class="project-summary">Deep learning plant pathology classification powered by MobileNetV3.</p>
+              <div class="project-insights">
+                <div class="insight-item">
+                  <span class="insight-label mono">PROBLEM SOLVED</span>
+                  <p>Delayed visual diagnosis of crop infections leads to preventable yield loss in field conditions.</p>
+                </div>
+                <div class="insight-item">
+                  <span class="insight-label mono">KEY INNOVATION</span>
+                  <p>Compact MobileNetV3 architecture engineered for low-compute classification without heavy server dependencies.</p>
+                </div>
+              </div>
+              <ul class="project-tech mono" aria-label="Technologies used">
+                <li>Python</li>
+                <li>PyTorch</li>
+                <li>Computer Vision</li>
+                <li>Deep Learning</li>
+              </ul>
+              <div class="project-footer">
+                <button type="button" class="btn-detail" data-project-open="agro-ai">
+                  <span>View Details</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                  <svg class="icon-fallback" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. TRACE-AI -->
+          <article class="project-entry" data-reveal="project">
+            <div class="project-media">
+              <img src="assets/images/trace-ai.svg" alt="TRACE-AI financial fraud detection schematic" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-header-meta mono">
+                <span class="project-idx">03</span>
+                <span class="project-domain">FINTECH / AML</span>
+              </div>
+              <h3 class="project-name">TRACE-AI — Financial Fraud Detection</h3>
+              <p class="project-summary">Financial fraud detection and anti-money laundering (AML) intelligence platform.</p>
+              <div class="project-insights">
+                <div class="insight-item">
+                  <span class="insight-label mono">PROBLEM SOLVED</span>
+                  <p>Static rule engines generate high false positives while missing multi-hop suspicious transaction patterns.</p>
+                </div>
+                <div class="insight-item">
+                  <span class="insight-label mono">KEY INNOVATION</span>
+                  <p>ML-driven transaction anomaly scoring paired with traceable investigative workflows and relational audit trails.</p>
+                </div>
+              </div>
+              <ul class="project-tech mono" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Machine Learning</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <div class="project-footer">
+                <button type="button" class="btn-detail" data-project-open="trace-ai">
+                  <span>View Details</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                  <svg class="icon-fallback" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. RESQ-LINK -->
+          <article class="project-entry project-entry--reverse" data-reveal="project">
+            <div class="project-media">
+              <img src="assets/images/resq-link.svg" alt="RESQ-LINK offline edge voice activation schematic" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-header-meta mono">
+                <span class="project-idx">04</span>
+                <span class="project-domain">EDGE AUDIO &amp; EMBEDDED</span>
+              </div>
+              <h3 class="project-name">RESQ-LINK — Offline Voice Activation for Edge Devices</h3>
+              <p class="project-summary">Low-latency offline voice command triggering engineered for constrained edge hardware.</p>
+              <div class="project-insights">
+                <div class="insight-item">
+                  <span class="insight-label mono">PROBLEM SOLVED</span>
+                  <p>Cloud-dependent voice assistants fail during connectivity blackouts and critical emergency scenarios.</p>
+                </div>
+                <div class="insight-item">
+                  <span class="insight-label mono">KEY INNOVATION</span>
+                  <p>On-device acoustic wake-word detection enabling autonomous edge activation with zero internet reliance.</p>
+                </div>
+              </div>
+              <ul class="project-tech mono" aria-label="Technologies used">
+                <li>ESP32</li>
+                <li>C</li>
+                <li>Embedded Systems</li>
+                <li>Edge AI</li>
+              </ul>
+              <div class="project-footer">
+                <button type="button" class="btn-detail" data-project-open="resq-link">
+                  <span>View Details</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                  <svg class="icon-fallback" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-rule" aria-hidden="true"><span class="section-rule-line"></span></div>
+
+    <!-- SECTION 06 — EXPERIENCE & ACHIEVEMENTS -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="header">
+          <p class="section-index mono">05 // EXPERIENCE &amp; ACHIEVEMENTS</p>
+          <h2 class="section-title" id="experience-heading">Engineering Milestones &amp; Track Record</h2>
+          <p class="section-lead">
+            Verified project and academic milestones alongside editable placeholders reserved for upcoming verified dates and awards.
+          </p>
+        </div>
+
+        <div class="exp-filters" role="tablist" aria-label="Filter experience entries">
+          <button type="button" class="exp-filter-btn is-active mono" data-exp-filter="all" role="tab" aria-selected="true">All Entries</button>
+          <button type="button" class="exp-filter-btn mono" data-exp-filter="verified" role="tab" aria-selected="false">Verified</button>
+          <button type="button" class="exp-filter-btn mono" data-exp-filter="editable" role="tab" aria-selected="false">Editable Slots</button>
+        </div>
+
+        <ol class="exp-timeline" aria-label="Experience and Achievements Timeline">
+          <li class="exp-item" data-exp-status="verified" data-reveal="timeline">
+            <span class="exp-marker exp-marker--active" aria-hidden="true"></span>
+            <div class="exp-head">
+              <span class="exp-category mono">PROJECT DEVELOPMENT</span>
+              <span class="exp-date mono">2024 – Present</span>
+            </div>
+            <h3 class="exp-title">Multi-Domain Embedded, Full-Stack &amp; AI Prototyping</h3>
+            <p class="exp-desc">
+              Architected and developed four applied prototypes across offline voice edge triggers (RESQ-LINK), health records (MEDIMIND), agricultural plant vision (AGRO AI), and financial AML analytics (TRACE-AI).
+            </p>
+          </li>
+
+          <li class="exp-item" data-exp-status="verified" data-reveal="timeline">
+            <span class="exp-marker exp-marker--active" aria-hidden="true"></span>
+            <div class="exp-head">
+              <span class="exp-category mono">ACADEMIC ACHIEVEMENTS</span>
+              <span class="exp-date mono">2022 – Present</span>
+            </div>
+            <h3 class="exp-title">Consistent Academic Standing in ECE &amp; Higher Secondary</h3>
+            <p class="exp-desc">
+              Pursuing B.E. Electronics and Communication Engineering at V.S.B. Engineering College (Autonomous), Karur with 8.01 / 10.0 CGPA, following 82% in HSC (2024) and 90% in SSLC (2022) at Holy Cross Matriculation Higher Secondary School.
+            </p>
+          </li>
+
+          <li class="exp-item" data-exp-status="editable" data-reveal="timeline">
+            <span class="exp-marker" aria-hidden="true"></span>
+            <div class="exp-head">
+              <span class="exp-category mono">HACKATHON PARTICIPATION</span>
+              <span class="exp-date mono">[Date / Event — Editable]</span>
+            </div>
+            <h3 class="exp-title">[Hackathon Name &amp; Team Role — Editable]</h3>
+            <p class="exp-desc">
+              Slot reserved for verified hackathon participation details, rapid prototype domain, and official placement or recognition once confirmed.
+            </p>
+          </li>
+
+          <li class="exp-item" data-exp-status="editable" data-reveal="timeline">
+            <span class="exp-marker" aria-hidden="true"></span>
+            <div class="exp-head">
+              <span class="exp-category mono">TECHNICAL COMPETITIONS</span>
+              <span class="exp-date mono">[Date / Symposium — Editable]</span>
+            </div>
+            <h3 class="exp-title">[Technical Competition / Paper Presentation — Editable]</h3>
+            <p class="exp-desc">
+              Slot reserved for verified symposiums, coding challenges, or hardware/robotics competition details and outcomes.
+            </p>
+          </li>
+
+          <li class="exp-item" data-exp-status="editable" data-reveal="timeline">
+            <span class="exp-marker" aria-hidden="true"></span>
+            <div class="exp-head">
+              <span class="exp-category mono">INTERNSHIP EXPERIENCE</span>
+              <span class="exp-date mono">[Duration — Editable]</span>
+            </div>
+            <h3 class="exp-title">[Organization &amp; Intern Role — Editable]</h3>
+            <p class="exp-desc">
+              Slot reserved for verified internship organization, dates, engineering responsibilities, and delivered outcomes.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="section-rule" aria-hidden="true"><span class="section-rule-line"></span></div>
+
+    <!-- SECTION 07 — CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro" data-reveal="up">
+            <p class="section-index mono">06 // CONTACT</p>
+            <h2 class="contact-title" id="contact-heading">LET'S BUILD SOMETHING EXTRAORDINARY.</h2>
+            <p class="section-lead">
+              Based in Tamil Nadu, India. Open to AI engineering collaborations, full-stack systems, embedded prototypes, and undergraduate research opportunities.
+            </p>
+
+            <div class="contact-directory">
+              <div class="directory-row">
+                <span class="directory-label mono">EMAIL (EDITABLE PLACEHOLDER)</span>
+                <div class="directory-action">
+                  <a class="directory-link mono" href="mailto:kavin.p@example.com">kavin.p@example.com</a>
+                  <button type="button" class="copy-chip mono" id="copy-email-btn" data-copy="kavin.p@example.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="directory-row">
+                <span class="directory-label mono">GITHUB</span>
+                <a class="directory-link directory-link--arrow mono" href="https://github.com/Kavinn2007" target="_blank" rel="noopener noreferrer">
+                  <span>github.com/Kavinn2007</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                  <svg class="icon-fallback" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+
+              <div class="directory-row">
+                <span class="directory-label mono">LINKEDIN</span>
+                <a class="directory-link directory-link--arrow mono" href="https://www.linkedin.com/in/kavin-padmanaban-4b8578332/" target="_blank" rel="noopener noreferrer">
+                  <span>linkedin.com/in/kavin-padmanaban-4b8578332</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                  <svg class="icon-fallback" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" data-reveal="up" novalidate>
+            <div class="field-group">
+              <label class="field-label mono" for="contact-name">YOUR NAME</label>
+              <input
+                class="field-input"
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="field-group">
+              <label class="field-label mono" for="contact-email">EMAIL ADDRESS</label>
+              <input
+                class="field-input"
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="you@domain.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div class="field-group">
+              <label class="field-label mono" for="contact-subject">TOPIC</label>
+              <input
+                class="field-input"
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="AI collaboration, full-stack build, hardware..."
+              >
+            </div>
+
+            <div class="field-group">
+              <label class="field-label mono" for="contact-message">MESSAGE</label>
+              <textarea
+                class="field-input field-textarea"
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Share project scope, timeline, or ideas..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Validate &amp; Prepare Message</span>
+              <i data-lucide="send" aria-hidden="true"></i>
+              <svg class="icon-fallback" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-feedback mono" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 08 — FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">KAVIN P.</p>
+        <p class="footer-tagline mono">Building Intelligent Systems.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Footer Social Links">
+        <a class="footer-link mono" href="https://github.com/Kavinn2007" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="github" aria-hidden="true"></i>
+          <span>GitHub</span>
+        </a>
+        <a class="footer-link mono" href="https://www.linkedin.com/in/kavin-padmanaban-4b8578332/" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="linkedin" aria-hidden="true"></i>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+
+      <p class="footer-copy mono">&copy; <span id="copyright-year">2026</span> Kavin P. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Control -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+    <svg class="icon-fallback" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel" id="modal-panel">
+      <div class="modal-top">
+        <span class="modal-kicker mono" id="modal-kicker">PROJECT CASE STUDY</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          <i data-lucide="x" aria-hidden="true"></i>
+          <svg class="icon-fallback" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-visual">
+        <img id="modal-image" src="" alt="" width="640" height="360">
+      </div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+
+      <div class="modal-grid">
+        <div class="modal-section">
+          <h4 class="modal-label mono">PROBLEM SOLVED</h4>
+          <p class="modal-copy" id="modal-problem"></p>
+        </div>
+        <div class="modal-section">
+          <h4 class="modal-label mono">KEY INNOVATION</h4>
+          <p class="modal-copy" id="modal-innovation"></p>
+        </div>
+      </div>
+
+      <div class="modal-section">
+        <h4 class="modal-label mono">ARCHITECTURE NOTES</h4>
+        <p class="modal-copy" id="modal-architecture"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4 class="modal-label mono">TECHNOLOGIES USED</h4>
+        <ul class="project-tech mono" id="modal-tech"></ul>
+      </div>
+
+      <div class="modal-foot">
+        <span class="modal-status mono" id="modal-status"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Libraries (CDN with full graceful offline fallback in JS) -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+  <!-- Modular Portfolio Scripts -->
+  <script src="js/animations.js" defer></script>
+  <script src="js/interactions.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

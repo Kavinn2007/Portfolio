@@ -1,0 +1,121 @@
+/* ==========================================================================
+   ANIMATION LAYER, SCROLL PROGRESS, CURSOR AURA & LENIS INTEGRATION
+   ========================================================================== */
+
+/* Lenis smooth scroll helpers */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+/* Scroll Progress Indicator */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 150;
+  pointer-events: none;
+  background: transparent;
+}
+
+.scroll-progress-bar {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--accent-mint) 55%, var(--accent-cyan) 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+/* Subtle Desktop Custom Cursor Aura */
+.cursor-aura {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(57, 230, 0, 0.45);
+  background: radial-gradient(circle, rgba(57, 230, 0, 0.14) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 190;
+  opacity: 0;
+  transform: translate3d(-100px, -100px, 0);
+  transition: opacity 220ms ease, width 200ms var(--ease-out), height 200ms var(--ease-out), border-color 200ms ease;
+  will-change: transform;
+}
+
+.cursor-aura.is-active {
+  opacity: 1;
+}
+
+.cursor-aura.is-interactive {
+  width: 50px;
+  height: 50px;
+  border-color: rgba(24, 226, 216, 0.65);
+}
+
+/* Split-Text Character Spans */
+.split-char {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.split-space {
+  display: inline-block;
+  width: 0.26em;
+}
+
+/* Subtle Atmospheric Breathing Fallback when GSAP is unavailable */
+@keyframes atmosphereBreath {
+  0%, 100% {
+    opacity: 0.9;
+    transform: translateX(-50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.04);
+  }
+}
+
+html:not(.has-gsap) .atmosphere-layer--base {
+  animation: atmosphereBreath 8.5s ease-in-out infinite;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-aura {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .cursor-aura {
+    display: none !important;
+  }
+
+  .atmosphere-layer--base {
+    animation: none !important;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

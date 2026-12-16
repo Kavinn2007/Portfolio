@@ -1,0 +1,15 @@
+# Environment and secrets
+.env
+.env.*
+
+# Dependencies and build caches
+node_modules/
+.cache/
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
