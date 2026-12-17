@@ -34,5 +34,5 @@ portfolio/
 
 ## Customization Notes
 
-- Replace `kavin.p@example.com` in `index.html` and connect `#contact-form` to your email/form endpoint when deploying.
+- **Contact Form**: Connect `#contact-form` to a form endpoint (such as Formspree) if server-side email delivery is desired. Direct contact email: `nrpkavin@gmail.com`.
 - Fill in editable slots in `#experience` once hackathon, competition, and internship dates are finalized.

@@ -541,7 +541,7 @@ window.PortfolioInteractions = (function () {
             copyBtn.textContent = 'Copy';
           }, 1800);
         } catch {
-          showToast(`Email placeholder: ${email}`);
+          showToast(`Email: ${email}`);
         }
       };
 
