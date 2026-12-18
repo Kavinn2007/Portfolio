@@ -1458,12 +1458,6 @@ h1, h2, h3, h4, p {
   letter-spacing: 0.06em;
 }
 
-.footer-tagline {
-  font-size: 0.78rem;
-  color: var(--accent);
-  margin-top: 4px;
-}
-
 .footer-links {
   display: flex;
   align-items: center;
